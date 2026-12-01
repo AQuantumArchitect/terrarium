@@ -32,6 +32,10 @@ The Ventura County and Santa Barbara County files are one worked example: the fo
 5. **Add a line** for your map to [research/README.md](research/README.md) under "Regional maps".
 6. **Open a pull request** (below).
 
+#### Check your map
+
+Run `python scripts/check_region.py` before opening a pull request.
+
 ## How to submit a pull request
 
 1. Fork this repository on GitHub.
