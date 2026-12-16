@@ -14,7 +14,7 @@ This repository is Terrarium's open canon. It holds what Terrarium means, the re
 
 ## The frame: one biome, many lenses
 
-Terrarium's thinking rests on one idea: **a resilience biome is a frame.** Set up a biome the way [SpaceWheat](https://github.com/AQuantumArchitect/SpaceWheat) sets one up, let it evolve, and forecast on it. The predicted state is set against what is observed, and the gap is surprise. Everything else in this repository, from water to care networks to craft and art, is a lens on that one biome. Read [the resilience biome](research/frame/resilience-frame.md) for the full idea, including what is still unknown (marked DARK rather than guessed).
+Terrarium's thinking rests on one idea: **a resilience biome is a frame.** Set up a biome the way [SpaceWheat](https://github.com/AQuantumArchitect/SpaceWheat) sets one up, let it evolve, and forecast on it. The predicted state is set against what is observed, and the gap is surprise. Everything else in this repository, from water to care networks to craft and art, is a lens on that one biome. Read [the resilience biome](research/frame/resilience-frame.md) for the full idea, including what is still unknown (marked DARK rather than guessed). [One idea, many applications](research/frame/one-idea.md) shows how the same biome applies at household, station and regional scale, and in sister projects.
 
 ## What Terrarium is working toward
 
