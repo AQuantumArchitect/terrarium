@@ -15,6 +15,8 @@ That is the whole idea. Luke Spooner's framing is that there is only one idea he
 - **Let it evolve:** the biome's state changes under its authored evolution and under the evidence that reaches it (Part 2).
 - **Forecast on it:** the biome's predicted state is set against the observed state, and the gap is surprise. That is what a frame does (Part 3).
 
+For how the same biome applies at household, station and regional scale, and in sister projects, see [One idea, many applications](one-idea.md).
+
 The earlier version of this document laid out a broad field of seventeen attractor families. They remain, recast as **lenses on one biome** (Part 5).
 
 ## Sources read
