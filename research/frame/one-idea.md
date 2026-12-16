@@ -46,7 +46,7 @@ The same object can run at very different speeds, depending on how fast evidence
 
 Some things look like separate projects but are lenses on the same biome.
 
-- **A craft bench or a gallery** is a lens where making and teaching move the knowledge terms. People gather where something skilled is being made, and skills pass from hand to hand (see [the craft and art lens](resilience-frame.md#lens-craft-and-art-the-gallery-the-glassblower-the-maker)).
+- **A craft bench or a gallery** is a lens where making and teaching move the knowledge terms. People gather where something skilled is being made, and skills pass from hand to hand (see [the craft and art lens](resilience-frame.md#lens-craft-and-art-the-gallery-the-glassblower-the-maker-)).
 - **A neighbor with no one checking on them** shows up as a care term with no one on the other side. The forecast makes that gap visible, so someone can take it. This is Terrarium's core story: care for the people most easily left alone.
 - **A physical node**, when funded, is simply the first biome with a building around it. There is no physical site today.
 
